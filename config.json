@@ -1,0 +1,9 @@
+{
+  "LAPTOP-55F2LH6K": {
+    "has_ollama": true,
+    "has_deepseek": true,
+    "has_other_models": false,
+    "ollama_installed_by_app": false,
+    "model_installed_by_app": false
+  }
+}
